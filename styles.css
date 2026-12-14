@@ -477,6 +477,17 @@
   text-align: right;
 }
 
+.editions-list__status a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 2px;
+}
+
+.editions-list__status a:hover {
+  color: var(--color-ink);
+}
+
 /* ---------- Closing Offer Statement ---------- */
 .closing-offer {
   display: flex;
